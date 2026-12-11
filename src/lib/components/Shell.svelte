@@ -21,9 +21,15 @@
 
   const sections: Section[] = [
     { href: urls.index, name: 'Overview', children: [] },
-    { href: urls.signup, name: 'Signup', children: [] },
+    // Hidden while signup.bthackathon.com is being reworked. Uncomment to bring the link back.
+    // { href: urls.signup, name: 'Signup', children: [] },
     { href: urls.donate, name: 'Donate', children: [] },
     { href: urls.mission, name: 'Mission', children: [] },
+    {
+      href: urls.y27Index,
+      name: '2027',
+      children: [{ href: urls.y27Index, name: 'Event', children: [] }]
+    },
     {
       href: urls.y26Index,
       name: '2026',
