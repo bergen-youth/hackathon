@@ -3,5 +3,5 @@ import { urls } from '#lib/urls.ts';
 import type { PageLoad } from './$types';
 
 export const load: PageLoad = () => {
-  redirect(302, urls.y26Index);
+  redirect(302, urls.y27Index);
 };

@@ -78,7 +78,7 @@
           year's raffle included gift certificates to local restaurants, subscriptions to online coding platforms, and more.
         </p>
         <div class="pt-4">
-          <Button href="https://donorbox.org/2026-bt-hackathon" label="Make a Donation" external />
+          <Button href="https://donorbox.org/2027-bt-hackathon" label="Make a Donation" external />
         </div>
       </div>
     </Card>
@@ -97,7 +97,7 @@
             cost={tier.cost}
             benefits={tier.benefits}
             featured={tier.featured ?? false}
-            href="https://donorbox.org/events/816634"
+            href="https://donorbox.org/events/987205"
             buttonLabel="Become a Sponsor"
           />
         {/each}

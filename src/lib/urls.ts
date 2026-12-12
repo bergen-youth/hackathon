@@ -24,6 +24,7 @@ export const urls = {
   y26Photos: '/Y26/photos',
   y26ProgramAd: '/Y26/program/ad',
   y26EventSummary: staticAsset(2026, '2026-BTCSP-Hackathon-Event-Summary.pdf'),
+  y27Index: '/Y27',
   mission: '/mission',
   donate: '/donate',
   press: '/press',
